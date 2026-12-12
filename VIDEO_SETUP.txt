@@ -1,0 +1,2 @@
+Save the generated highway & bridge aerial video as assets/infrastructure.mp4.
+The homepage will automatically play it with assets/hero-poster.jpg as the crisp fallback poster.
